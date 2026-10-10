@@ -81,7 +81,7 @@ brew "openssl@3"
 brew "pkgconf"
 brew "cmake"
 brew "maven"
-brew "libpq"
+brew "libpq", link: true  # psql/pg_dump/pg_restore on PATH (keg-only otherwise)
 brew "rustup"
 brew "python@3.12"
 
