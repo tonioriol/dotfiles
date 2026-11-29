@@ -119,6 +119,64 @@ tap "hashicorp/tap"
 brew "hashicorp/tap/terraform"
 tap "anomalyco/tap"
 brew "anomalyco/tap/opencode"
+tap "cameroncooke/axe"
+brew "cameroncooke/axe/axe"
+tap "openclaw/tap"
+brew "openclaw/tap/wacli"
+
+# === Git, CI and security ===
+brew "actionlint"
+brew "age"
+brew "cargo-deny"
+brew "cocogitto"
+brew "git-filter-repo"
+brew "gitleaks"
+
+# === Networking and remote ===
+brew "cloudflared"
+brew "sshpass"
+brew "tailscale"
+brew "wireguard-tools"
+brew "wireshark"
+brew "ingress2gateway"
+brew "kind"
+
+# === Backup and recovery ===
+brew "borgbackup"
+brew "kopia"
+brew "rclone"
+brew "restic"
+brew "testdisk"
+brew "e2fsprogs"
+
+# === Apple, iOS and Android dev ===
+brew "asc"
+brew "cocoapods"
+brew "xcode-build-server"
+brew "xcodegen"
+brew "ios-webkit-debug-proxy"
+brew "libimobiledevice"
+brew "apktool"
+brew "jadx"
+brew "scrcpy"
+
+# === Compilers and libraries ===
+brew "gcc"
+brew "llvm"
+brew "mingw-w64"
+brew "mbedtls@3", link: true
+brew "elixir"
+brew "perltidy"
+brew "postgresql@18"
+
+# === Media and music ===
+brew "mpv"
+brew "media-control"
+brew "nowplaying-cli"
+brew "nicotine-plus"
+brew "svtplay-dl"
+brew "youtubeuploader"
+brew "transmission-cli"
 
 # ============================================================================
 # Casks (GUI Applications)
@@ -199,3 +257,73 @@ cask "teamviewer"
 cask "rsyncui"
 # Torrent: lightweight BitTorrent client
 cask "transmission"
+
+# === More browsers and editors ===
+cask "zen"
+cask "microsoft-edge"
+cask "ghostty"
+cask "sublime-text"
+cask "bruno"
+cask "font-monaspace"
+
+# === AI and agents ===
+cask "claude"
+cask "opencode-desktop"
+cask "muse-code"
+
+# === Mobile and cloud SDKs ===
+cask "android-commandlinetools"
+cask "android-ndk"
+cask "android-platform-tools"
+cask "flutter"
+cask "gcloud-cli"
+
+# === Network tools ===
+cask "angry-ip-scanner"
+cask "cloudflare-warp"
+cask "fing"
+cask "mitmproxy"
+cask "netspot"
+cask "tripmode"
+cask "zeronet"
+
+# === Utilities ===
+cask "caffeine"
+cask "copyq"
+cask "flycut"
+cask "disk-drill"
+cask "languagetool-desktop"
+tap "deskflow/tap"
+cask "deskflow/tap/deskflow"
+
+# === 3D printing ===
+cask "creality-print"
+cask "orcaslicer"
+
+# === Media, reading and games ===
+cask "spotify"
+cask "vlc"
+cask "soulseek"
+cask "calibre"
+cask "canva"
+cask "openemu"
+tap "tonioriol/scroblebler"
+cask "tonioriol/scroblebler/scroblebler"
+
+# === Communication ===
+cask "discord"
+cask "thunderbird"
+
+# ============================================================================
+# Mac App Store (needs App Store sign-in; ids from `mas list`)
+# ============================================================================
+mas "1Password for Safari", id: 1569813296
+mas "GarageBand", id: 682658836
+mas "Harvest", id: 506189836
+mas "iMovie", id: 408981434
+mas "Keynote", id: 409183694
+mas "Numbers", id: 409203825
+mas "Pages", id: 409201541
+mas "uBlock Origin Lite", id: 6745342698
+mas "Userscripts", id: 1463298887
+mas "Xcode", id: 497799835
